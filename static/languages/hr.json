@@ -1,13 +1,18 @@
 {
-  "heading": "Koliki je udio mladih u EU?",
-  "subheading": "U 2025. godini prosječni postotak stanovništva EU u dobi od 15 do 24 godine bio je 10,7% (u 2024. godini bio je 10,7%, a prethodne godine 10,6%).",
+  "heading": "Koliki je udio ljudi u dobi od 15 do 24 godine u EU?",
+  "subheading": "U 2025. godini 10,8% stanovništva EU bilo je u dobi od 15 do 24 godine. Irska je zabilježila najveći udio s 12,7%, dok je Malta imala najniži s 9,4%.",
   "legend1": "Nema dostupnih podataka",
   "tooltip1": "stanovništva",
   "textSourceDescription": "Izvor",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026.)",
   "textNoteDescription": "Bilješka",
-  "textNote": "Eurostat je statistički ured Europske unije, odgovoran za objavljivanje visokokvalitetnih statistika i pokazatelja na razini cijele Europe koji omogućuju usporedbe između zemalja i regija.",
+  "textNote": "Brojke prikazuju udio osoba u dobi od 15 do 24 godine u ukupnom stanovništvu svake zemlje 1. siječnja 2025., uključujući oba spola. Vrijednosti koriste izravno objavljeni udio stanovništva Eurostata za dob od 15 do 24 godine i prikazane su na jednu decimalu. Brojke za Francusku, Poljsku i Rumunjsku su preliminarne i/ili procijenjene.",
   "textDataAccess": "Pristup podacima",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Kliknite za više informacija"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Kliknite za više informacija",
+  "title": "Koliki je udio ljudi u dobi od 15 do 24 godine u EU?",
+  "subtitle": "U 2025. godini 10,8% stanovništva EU bilo je u dobi od 15 do 24 godine. Irska je zabilježila najveći udio s 12,7%, dok je Malta imala najniži s 9,4%.",
+  "linkDataAccessDescription": "Pristup podacima",
+  "customUnitLabel": "stanovništva",
+  "tooltipExtraInfoLabel": "Kliknite za više informacija"
 }

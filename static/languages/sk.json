@@ -1,13 +1,18 @@
 {
-  "heading": "Aký je podiel mladých ľudí v EÚ?",
-  "subheading": "V roku 2025 bol priemerný percentuálny podiel obyvateľstva EÚ vo veku 15 až 24 rokov 10,7 % (v roku 2024 to bolo 10,7 % a v predchádzajúcom roku 10,6 %).",
+  "heading": "Aký je podiel ľudí vo veku 15 – 24 rokov v EÚ?",
+  "subheading": "V roku 2025 bolo 10,8 % populácie EÚ vo veku 15 – 24 rokov. Írsko zaznamenalo najvyšší podiel s 12,7 %, zatiaľ čo Malta mala najnižší podiel s 9,4 %.",
   "legend1": "Nie sú k dispozícii žiadne údaje",
   "tooltip1": "populácie",
   "textSourceDescription": "Zdroj",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Poznámka",
-  "textNote": "Eurostat je štatistický úrad Európskej únie zodpovedný za publikovanie vysokokvalitných celoeurópskych štatistík a ukazovateľov, ktoré umožňujú porovnávanie medzi krajinami a regiónmi.",
+  "textNote": "Údaje zobrazujú podiel ľudí vo veku 15 – 24 rokov na celkovom počte obyvateľov každej krajiny k 1. januáru 2025 vrátane oboch pohlaví. Hodnoty používajú priamo zverejnený podiel obyvateľstva vo veku 15 – 24 rokov Eurostatom a sú zobrazené s presnosťou na jedno desatinné miesto. Údaje pre Francúzsko, Poľsko a Rumunsko sú predbežné a/alebo odhadované.",
   "textDataAccess": "Prístup k údajom",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Kliknite pre viac informácií"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Kliknite pre viac informácií",
+  "title": "Aký je podiel ľudí vo veku 15 – 24 rokov v EÚ?",
+  "subtitle": "V roku 2025 bolo 10,8 % populácie EÚ vo veku 15 – 24 rokov. Írsko zaznamenalo najvyšší podiel s 12,7 %, zatiaľ čo Malta mala najnižší podiel s 9,4 %.",
+  "linkDataAccessDescription": "Prístup k údajom",
+  "customUnitLabel": "populácie",
+  "tooltipExtraInfoLabel": "Kliknite pre viac informácií"
 }

@@ -1,13 +1,18 @@
 {
-  "heading": "¿Cuál es el porcentaje de jóvenes en la UE?",
-  "subheading": "En 2025, el porcentaje medio de la población de la UE de entre 15 y 24 años era del 10,7 % (era del 10,7 % en 2024 y del 10,6 % el año anterior).",
+  "heading": "¿Cuál es el porcentaje de personas de entre 15 y 24 años en la UE?",
+  "subheading": "En 2025, el 10,8% de la población de la UE tenía entre 15 y 24 años. Irlanda registró el porcentaje más alto, con un 12,7%, mientras que Malta tuvo el más bajo, con un 9,4%.",
   "legend1": "No hay datos disponibles",
   "tooltip1": "de población",
   "textSourceDescription": "Fuente",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Nota",
-  "textNote": "Eurostat es la oficina estadística de la Unión Europea, responsable de publicar estadísticas e indicadores de alta calidad a nivel europeo que permiten realizar comparaciones entre países y regiones.",
+  "textNote": "Las cifras muestran el porcentaje de personas de entre 15 y 24 años con respecto a la población total de cada país al 1 de enero de 2025, incluyendo a ambos sexos. Los valores se basan en el porcentaje de población publicado directamente por Eurostat para el grupo de edad de 15 a 24 años y se muestran con un decimal. Las cifras de Francia, Polonia y Rumanía son preliminares o estimadas.",
   "textDataAccess": "Acceder a los datos",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Haz clic para obtener más información."
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Haz clic para obtener más información.",
+  "title": "¿Cuál es el porcentaje de personas de entre 15 y 24 años en la UE?",
+  "subtitle": "En 2025, el 10,8% de la población de la UE tenía entre 15 y 24 años. Irlanda registró el porcentaje más alto, con un 12,7%, mientras que Malta tuvo el más bajo, con un 9,4%.",
+  "linkDataAccessDescription": "Acceder a los datos",
+  "customUnitLabel": "de población",
+  "tooltipExtraInfoLabel": "Haz clic para obtener más información."
 }

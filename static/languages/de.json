@@ -1,13 +1,18 @@
 {
-  "heading": "Wie hoch ist der Anteil junger Menschen in der EU?",
-  "subheading": "Im Jahr 2025 betrug der durchschnittliche Anteil der Bevölkerung im Alter von 15 bis 24 Jahren in der EU 10,7 % (im Jahr 2024 waren es 10,7 % und im Vorjahr 10,6 %).",
+  "heading": "Wie hoch ist der Anteil der 15- bis 24-Jährigen an der EU-Bevölkerung?",
+  "subheading": "Im Jahr 2025 waren 10,8 % der EU-Bevölkerung zwischen 15 und 24 Jahre alt. Irland verzeichnete mit 12,7 % den höchsten Anteil, Malta mit 9,4 % den niedrigsten.",
   "legend1": "Keine Daten verfügbar",
   "tooltip1": "Bevölkerung",
   "textSourceDescription": "Quelle",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Notiz",
-  "textNote": "Eurostat ist das statistische Amt der Europäischen Union und verantwortlich für die Veröffentlichung qualitativ hochwertiger, europaweiter Statistiken und Indikatoren, die Vergleiche zwischen Ländern und Regionen ermöglichen.",
+  "textNote": "Die Zahlen geben den Anteil der 15- bis 24-Jährigen an der Gesamtbevölkerung der jeweiligen Länder zum 1. Januar 2025 an (beide Geschlechter). Die Werte basieren auf den von Eurostat direkt veröffentlichten Bevölkerungsanteilen für diese Altersgruppe und sind auf eine Dezimalstelle gerundet. Die Angaben für Frankreich, Polen und Rumänien sind vorläufig bzw. geschätzt.",
   "textDataAccess": "Greifen Sie auf die Daten zu.",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Klicken Sie hier für weitere Informationen."
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Klicken Sie hier für weitere Informationen.",
+  "title": "Wie hoch ist der Anteil der 15- bis 24-Jährigen an der EU-Bevölkerung?",
+  "subtitle": "Im Jahr 2025 waren 10,8 % der EU-Bevölkerung zwischen 15 und 24 Jahre alt. Irland verzeichnete mit 12,7 % den höchsten Anteil, Malta mit 9,4 % den niedrigsten.",
+  "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
+  "customUnitLabel": "Bevölkerung",
+  "tooltipExtraInfoLabel": "Klicken Sie hier für weitere Informationen."
 }

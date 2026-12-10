@@ -1,13 +1,18 @@
 {
-  "heading": "Care este ponderea tinerilor în UE?",
-  "subheading": "În 2025, procentul mediu al populației UE cu vârsta cuprinsă între 15 și 24 de ani a fost de 10,7% (a fost de 10,7% în 2024 și de 10,6% în anul precedent).",
+  "heading": "Care este ponderea persoanelor cu vârste cuprinse între 15 și 24 de ani în UE?",
+  "subheading": "În 2025, 10,8% din populația UE avea vârsta cuprinsă între 15 și 24 de ani. Irlanda a înregistrat cea mai mare pondere, de 12,7%, în timp ce Malta a avut cea mai mică, de 9,4%.",
   "legend1": "Nu sunt disponibile date",
   "tooltip1": "din populație",
   "textSourceDescription": "Sursă",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Nota",
-  "textNote": "Eurostat este oficiul statistic al Uniunii Europene, responsabil pentru publicarea de statistici și indicatori de înaltă calitate la nivel european, care permit comparații între țări și regiuni.",
+  "textNote": "Cifrele prezintă procentul persoanelor cu vârste cuprinse între 15 și 24 de ani din populația totală a fiecărei țări la 1 ianuarie 2025, inclusiv ambele sexe. Valorile utilizează procentul populației publicat direct de Eurostat pentru vârstele 15-24 de ani și sunt prezentate cu o zecimală. Cifrele pentru Franța, Polonia și România sunt preliminare și/sau estimate.",
   "textDataAccess": "Accesați datele",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=ro",
-  "textCountryClick": "Faceți clic pentru mai multe informații"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Faceți clic pentru mai multe informații",
+  "title": "Care este ponderea persoanelor cu vârste cuprinse între 15 și 24 de ani în UE?",
+  "subtitle": "În 2025, 10,8% din populația UE avea vârsta cuprinsă între 15 și 24 de ani. Irlanda a înregistrat cea mai mare pondere, de 12,7%, în timp ce Malta a avut cea mai mică, de 9,4%.",
+  "linkDataAccessDescription": "Accesați datele",
+  "customUnitLabel": "din populație",
+  "tooltipExtraInfoLabel": "Faceți clic pentru mai multe informații"
 }

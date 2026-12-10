@@ -1,13 +1,18 @@
 {
-  "heading": "Kokia jaunimo dalis ES?",
-  "subheading": "2025 m. vidutinis ES gyventojų nuo 15 iki 24 metų amžiaus procentas buvo 10,7 % (2024 m. jis buvo 10,7 %, o ankstesniais metais – 10,6 %).",
+  "heading": "Kokia yra 15–24 metų amžiaus žmonių dalis ES?",
+  "subheading": "2025 m. 10,8 % ES gyventojų buvo 15–24 metų amžiaus. Didžiausia dalis buvo Airijoje – 12,7 %, o mažiausia – Maltoje – 9,4 %.",
   "legend1": "Nėra duomenų",
   "tooltip1": "gyventojų",
   "textSourceDescription": "Šaltinis",
-  "textSource": "Eurostatas",
+  "textSource": "Eurostatas (2026 m.)",
   "textNoteDescription": "Pastaba",
-  "textNote": "„Eurostat“ yra Europos Sąjungos statistikos tarnyba, atsakinga už aukštos kokybės visos Europos statistikos ir rodiklių, leidžiančių palyginti šalis ir regionus, skelbimą.",
+  "textNote": "Skaičiai rodo 15–24 metų amžiaus žmonių dalį, palyginti su bendru kiekvienos šalies gyventojų skaičiumi 2025 m. sausio 1 d., įskaitant abiejų lyčių atstovus. Vertės pateikiamos naudojant tiesiogiai „Eurostat“ paskelbtą 15–24 metų amžiaus gyventojų dalies duomenis, ir jos pateikiamos suapvalinus iki vieno skaičiaus po kablelio. Prancūzijos, Lenkijos ir Rumunijos duomenys yra preliminarūs ir (arba) apytiksliai.",
   "textDataAccess": "Prieiga prie duomenų",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Spustelėkite norėdami gauti daugiau informacijos"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Spustelėkite norėdami gauti daugiau informacijos",
+  "title": "Kokia yra 15–24 metų amžiaus žmonių dalis ES?",
+  "subtitle": "2025 m. 10,8 % ES gyventojų buvo 15–24 metų amžiaus. Didžiausia dalis buvo Airijoje – 12,7 %, o mažiausia – Maltoje – 9,4 %.",
+  "linkDataAccessDescription": "Prieiga prie duomenų",
+  "customUnitLabel": "gyventojų",
+  "tooltipExtraInfoLabel": "Spustelėkite norėdami gauti daugiau informacijos"
 }

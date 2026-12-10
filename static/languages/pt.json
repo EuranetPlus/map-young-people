@@ -1,13 +1,18 @@
 {
-  "heading": "Qual a percentagem de jovens na UE?",
-  "subheading": "Em 2025, a percentagem média da população da UE com idades entre os 15 e os 24 anos era de 10,7% (era de 10,7% em 2024 e de 10,6% no ano anterior).",
+  "heading": "Qual é a percentagem de pessoas com idades entre 15 e 24 anos na UE?",
+  "subheading": "Em 2025, 10,8% da população da UE tinha entre 15 e 24 anos. A Irlanda registrou a maior porcentagem, com 12,7%, enquanto Malta teve a menor, com 9,4%.",
   "legend1": "Não há dados disponíveis.",
   "tooltip1": "da população",
   "textSourceDescription": "Fonte",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Observação",
-  "textNote": "O Eurostat é o serviço de estatística da União Europeia, responsável pela publicação de estatísticas e indicadores de alta qualidade a nível europeu, que permitem comparações entre países e regiões.",
+  "textNote": "Os dados mostram a proporção de pessoas entre 15 e 24 anos na população total de cada país em 1 de janeiro de 2025, incluindo ambos os sexos. Os valores utilizam a percentagem da população entre 15 e 24 anos publicada diretamente pelo Eurostat e são apresentados com uma casa decimal. Os dados para França, Polónia e Roménia são preliminares e/ou estimados.",
   "textDataAccess": "Acesse os dados",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Clique para mais informações"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Clique para mais informações",
+  "title": "Qual é a percentagem de pessoas com idades entre 15 e 24 anos na UE?",
+  "subtitle": "Em 2025, 10,8% da população da UE tinha entre 15 e 24 anos. A Irlanda registrou a maior porcentagem, com 12,7%, enquanto Malta teve a menor, com 9,4%.",
+  "linkDataAccessDescription": "Acesse os dados",
+  "customUnitLabel": "da população",
+  "tooltipExtraInfoLabel": "Clique para mais informações"
 }

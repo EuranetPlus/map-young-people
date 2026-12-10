@@ -1,13 +1,18 @@
 {
-  "heading": "Kolikšen je delež mladih v EU?",
-  "subheading": "Leta 2025 je bil povprečni odstotek prebivalstva EU, starega od 15 do 24 let, 10,7 % (leta 2024 je bil 10,7 %, leto prej pa 10,6 %).",
+  "heading": "Kolikšen je delež ljudi, starih od 15 do 24 let, v EU?",
+  "subheading": "Leta 2025 je bilo 10,8 % prebivalstva EU starih od 15 do 24 let. Irska je zabeležila najvišji delež, 12,7 %, Malta pa najnižjega, 9,4 %.",
   "legend1": "Ni na voljo podatkov",
   "tooltip1": "prebivalstva",
   "textSourceDescription": "Vir",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Opomba",
-  "textNote": "Eurostat je statistični urad Evropske unije, odgovoren za objavljanje visokokakovostnih statističnih podatkov in kazalnikov za celotno Evropo, ki omogočajo primerjave med državami in regijami.",
+  "textNote": "Podatki prikazujejo delež prebivalstva, starega od 15 do 24 let, v celotnem prebivalstvu posamezne države na dan 1. januarja 2025, vključno z obema spoloma. Vrednosti uporabljajo neposredno objavljeni delež prebivalstva za starostno skupino od 15 do 24 let, ki ga je objavil Eurostat, in so prikazane na eno decimalno mesto. Podatki za Francijo, Poljsko in Romunijo so predhodni in/ali ocenjeni.",
   "textDataAccess": "Dostop do podatkov",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Kliknite za več informacij"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Kliknite za več informacij",
+  "title": "Kolikšen je delež ljudi, starih od 15 do 24 let, v EU?",
+  "subtitle": "Leta 2025 je bilo 10,8 % prebivalstva EU starih od 15 do 24 let. Irska je zabeležila najvišji delež, 12,7 %, Malta pa najnižjega, 9,4 %.",
+  "linkDataAccessDescription": "Dostop do podatkov",
+  "customUnitLabel": "prebivalstva",
+  "tooltipExtraInfoLabel": "Kliknite za več informacij"
 }

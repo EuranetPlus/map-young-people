@@ -1,13 +1,18 @@
 {
-  "heading": "Milline on noorte osakaal EL-is?",
-  "subheading": "2025. aastal oli EL-i keskmine 15–24-aastaste elanike osakaal 10,7% (2024. aastal oli see 10,7% ja aasta varem 10,6%).",
+  "heading": "Milline on 15–24-aastaste osakaal ELis?",
+  "subheading": "2025. aastal oli 10,8% ELi elanikkonnast vanuses 15–24. Iirimaal registreeriti kõrgeim osakaal 12,7% ja Maltal madalaim 9,4%.",
   "legend1": "Andmed pole saadaval",
   "tooltip1": "elanikkonnast",
   "textSourceDescription": "Allikas",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Märkus",
-  "textNote": "Eurostat on Euroopa Liidu statistikaamet, mis avaldab kvaliteetset üleeuroopalist statistikat ja näitajaid, mis võimaldavad riikide ja piirkondade vahelist võrdlust.",
+  "textNote": "Arvud näitavad 15–24-aastaste osakaalu iga riigi kogurahvastikust seisuga 1. jaanuar 2025, hõlmates mõlemat sugu. Väärtused põhinevad Eurostati otse avaldatud rahvastiku osakaalul 15–24-aastaste kohta ja on esitatud ühe kümnendkoha täpsusega. Prantsusmaa, Poola ja Rumeenia andmed on esialgsed ja/või hinnangulised.",
   "textDataAccess": "Juurdepääs andmetele",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Lisateabe saamiseks klõpsake"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Lisateabe saamiseks klõpsake",
+  "title": "Milline on 15–24-aastaste osakaal ELis?",
+  "subtitle": "2025. aastal oli 10,8% ELi elanikkonnast vanuses 15–24. Iirimaal registreeriti kõrgeim osakaal 12,7% ja Maltal madalaim 9,4%.",
+  "linkDataAccessDescription": "Juurdepääs andmetele",
+  "customUnitLabel": "elanikkonnast",
+  "tooltipExtraInfoLabel": "Lisateabe saamiseks klõpsake"
 }

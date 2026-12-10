@@ -1,13 +1,18 @@
 {
-  "heading": "Kāda ir jauniešu daļa ES?",
-  "subheading": "2025. gadā ES vidējais iedzīvotāju īpatsvars vecumā no 15 līdz 24 gadiem bija 10,7 % (2024. gadā tas bija 10,7 %, bet iepriekšējā gadā — 10,6 %).",
+  "heading": "Kāda ir 15–24 gadus vecu iedzīvotāju daļa ES?",
+  "subheading": "2025. gadā 10,8 % ES iedzīvotāju bija vecumā no 15 līdz 24 gadiem. Visaugstākā daļa bija Īrijā — 12,7 %, savukārt viszemākā — Maltā — 9,4 %.",
   "legend1": "Dati nav pieejami",
   "tooltip1": "iedzīvotāju",
   "textSourceDescription": "Avots",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Piezīme",
-  "textNote": "Eurostat ir Eiropas Savienības statistikas birojs, kas ir atbildīgs par augstas kvalitātes Eiropas mēroga statistikas un rādītāju publicēšanu, kas ļauj veikt salīdzinājumus starp valstīm un reģioniem.",
+  "textNote": "Skaitļi parāda 15–24 gadus veco iedzīvotāju īpatsvaru katras valsts kopējā iedzīvotāju skaitā 2025. gada 1. janvārī, ieskaitot abus dzimumus. Vērtības ir aprēķinātas, izmantojot Eurostat tieši publicēto iedzīvotāju īpatsvaru vecumā no 15 līdz 24 gadiem, un tās ir norādītas ar precizitāti līdz vienai zīmei aiz komata. Francijas, Polijas un Rumānijas skaitļi ir provizoriski un/vai aplēsti.",
   "textDataAccess": "Piekļūstiet datiem",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Noklikšķiniet, lai iegūtu plašāku informāciju"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Noklikšķiniet, lai iegūtu plašāku informāciju",
+  "title": "Kāda ir 15–24 gadus vecu iedzīvotāju daļa ES?",
+  "subtitle": "2025. gadā 10,8 % ES iedzīvotāju bija vecumā no 15 līdz 24 gadiem. Visaugstākā daļa bija Īrijā — 12,7 %, savukārt viszemākā — Maltā — 9,4 %.",
+  "linkDataAccessDescription": "Piekļūstiet datiem",
+  "customUnitLabel": "iedzīvotāju",
+  "tooltipExtraInfoLabel": "Noklikšķiniet, lai iegūtu plašāku informāciju"
 }

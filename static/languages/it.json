@@ -1,13 +1,18 @@
 {
-  "heading": "Qual è la percentuale di giovani nell'UE?",
-  "subheading": "Nel 2025, la percentuale media della popolazione dell'UE di età compresa tra i 15 e i 24 anni era del 10,7% (era del 10,7% nel 2024 e del 10,6% l'anno precedente).",
+  "heading": "Qual è la percentuale di persone di età compresa tra 15 e 24 anni nell'UE?",
+  "subheading": "Nel 2025, il 10,8% della popolazione dell'UE aveva un'età compresa tra i 15 e i 24 anni. L'Irlanda ha registrato la percentuale più alta, pari al 12,7%, mentre Malta ha avuto la percentuale più bassa, con il 9,4%.",
   "legend1": "Nessun dato disponibile",
   "tooltip1": "della popolazione",
   "textSourceDescription": "Fonte",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Nota",
-  "textNote": "Eurostat è l'ufficio statistico dell'Unione europea, responsabile della pubblicazione di statistiche e indicatori di alta qualità a livello europeo che consentono confronti tra paesi e regioni.",
+  "textNote": "Le cifre mostrano la percentuale di persone di età compresa tra 15 e 24 anni rispetto alla popolazione totale di ciascun paese al 1° gennaio 2025, includendo entrambi i sessi. I valori si basano sulla percentuale di popolazione di età compresa tra 15 e 24 anni pubblicata direttamente da Eurostat e sono arrotondati a una cifra decimale. I dati relativi a Francia, Polonia e Romania sono preliminari e/o stimati.",
   "textDataAccess": "Accedere ai dati",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Clicca per maggiori informazioni"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Clicca per maggiori informazioni",
+  "title": "Qual è la percentuale di persone di età compresa tra 15 e 24 anni nell'UE?",
+  "subtitle": "Nel 2025, il 10,8% della popolazione dell'UE aveva un'età compresa tra i 15 e i 24 anni. L'Irlanda ha registrato la percentuale più alta, pari al 12,7%, mentre Malta ha avuto la percentuale più bassa, con il 9,4%.",
+  "linkDataAccessDescription": "Accedere ai dati",
+  "customUnitLabel": "della popolazione",
+  "tooltipExtraInfoLabel": "Clicca per maggiori informazioni"
 }

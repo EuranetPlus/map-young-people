@@ -1,13 +1,18 @@
 {
-  "heading": "Wat is het aandeel jongeren in de EU?",
-  "subheading": "In 2025 bedroeg het gemiddelde percentage van de bevolking in de EU tussen de 15 en 24 jaar 10,7% (het was 10,7% in 2024 en 10,6% het jaar daarvoor).",
+  "heading": "Wat is het aandeel van mensen tussen de 15 en 24 jaar in de EU?",
+  "subheading": "In 2025 was 10,8% van de EU-bevolking tussen de 15 en 24 jaar oud. Ierland had het hoogste aandeel met 12,7%, terwijl Malta het laagste had met 9,4%.",
   "legend1": "Geen gegevens beschikbaar",
   "tooltip1": "van de bevolking",
   "textSourceDescription": "Bron",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Opmerking",
-  "textNote": "Eurostat is het statistisch bureau van de Europese Unie en is verantwoordelijk voor de publicatie van hoogwaardige, Europees brede statistieken en indicatoren die vergelijkingen tussen landen en regio's mogelijk maken.",
+  "textNote": "De cijfers tonen het percentage 15- tot 24-jarigen van de totale bevolking van elk land op 1 januari 2025, inclusief beide geslachten. De waarden zijn gebaseerd op de door Eurostat rechtstreeks gepubliceerde bevolkingsaandelen voor 15- tot 24-jarigen en worden weergegeven met één cijfer achter de komma. De cijfers voor Frankrijk, Polen en Roemenië zijn voorlopig en/of schattingen.",
   "textDataAccess": "Toegang tot de gegevens",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Klik hier voor meer informatie"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Klik hier voor meer informatie",
+  "title": "Wat is het aandeel van mensen tussen de 15 en 24 jaar in de EU?",
+  "subtitle": "In 2025 was 10,8% van de EU-bevolking tussen de 15 en 24 jaar oud. Ierland had het hoogste aandeel met 12,7%, terwijl Malta het laagste had met 9,4%.",
+  "linkDataAccessDescription": "Toegang tot de gegevens",
+  "customUnitLabel": "van de bevolking",
+  "tooltipExtraInfoLabel": "Klik hier voor meer informatie"
 }

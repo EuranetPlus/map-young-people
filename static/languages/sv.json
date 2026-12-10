@@ -1,13 +1,18 @@
 {
-  "heading": "Hur stor är andelen unga i EU?",
-  "subheading": "År 2025 var EU:s genomsnittliga andel av befolkningen i åldern 15 till 24 år 10,7 % (den var 10,7 % år 2024 och 10,6 % året innan).",
+  "heading": "Hur stor är andelen personer i åldern 15–24 år i EU?",
+  "subheading": "År 2025 var 10,8 % av EU:s befolkning i åldern 15–24 år. Irland hade den högsta andelen med 12,7 %, medan Malta hade den lägsta med 9,4 %.",
   "legend1": "Inga data tillgängliga",
   "tooltip1": "av befolkningen",
   "textSourceDescription": "Källa",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Notera",
-  "textNote": "Eurostat är Europeiska unionens statistikkontor och ansvarar för att publicera högkvalitativ statistik och indikatorer för hela Europa som möjliggör jämförelser mellan länder och regioner.",
+  "textNote": "Siffrorna visar personer i åldern 15–24 år som andel av varje lands totala befolkning den 1 januari 2025, inklusive båda könen. Värdena använder Eurostats direkt publicerade befolkningsandel för åldrarna 15–24 år och visas med en decimal. Siffrorna för Frankrike, Polen och Rumänien är preliminära och/eller uppskattade.",
   "textDataAccess": "Åtkomst till data",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Klicka för mer information"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Klicka för mer information",
+  "title": "Hur stor är andelen personer i åldern 15–24 år i EU?",
+  "subtitle": "År 2025 var 10,8 % av EU:s befolkning i åldern 15–24 år. Irland hade den högsta andelen med 12,7 %, medan Malta hade den lägsta med 9,4 %.",
+  "linkDataAccessDescription": "Åtkomst till data",
+  "customUnitLabel": "av befolkningen",
+  "tooltipExtraInfoLabel": "Klicka för mer information"
 }

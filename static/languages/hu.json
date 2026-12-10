@@ -1,13 +1,18 @@
 {
-  "heading": "Mekkora a fiatalok aránya az EU-ban?",
-  "subheading": "2025-ben az EU átlagos 15 és 24 év közötti lakosságaránya 10,7% volt (2024-ben 10,7%, az előző évben pedig 10,6%).",
+  "heading": "Mekkora a 15–24 évesek aránya az EU-ban?",
+  "subheading": "2025-ben az EU lakosságának 10,8%-a volt 15–24 éves. Írországban volt a legmagasabb, 12,7%-os, míg Máltán a legalacsonyabb, 9,4%-os arány.",
   "legend1": "Nincsenek elérhető adatok",
   "tooltip1": "a lakosság",
   "textSourceDescription": "Forrás",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Jegyzet",
-  "textNote": "Az Eurostat az Európai Unió statisztikai hivatala, amely felelős az országok és régiók közötti összehasonlítást lehetővé tevő, kiváló minőségű, európai szintű statisztikák és mutatók közzétételéért.",
+  "textNote": "Az adatok a 15–24 éves korosztályt mutatják az egyes országok teljes népességéhez viszonyítva 2025. január 1-jén, mindkét nemet figyelembe véve. Az értékek az Eurostat közvetlenül közzétett, a 15–24 éves korosztályra vonatkozó népességarányát használják, és egy tizedesjegyre kerekítve szerepelnek. Franciaország, Lengyelország és Románia adatai előzetesek és/vagy becsültek.",
   "textDataAccess": "Hozzáférés az adatokhoz",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Kattintson a további információkért"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Kattintson a további információkért",
+  "title": "Mekkora a 15–24 évesek aránya az EU-ban?",
+  "subtitle": "2025-ben az EU lakosságának 10,8%-a volt 15–24 éves. Írországban volt a legmagasabb, 12,7%-os, míg Máltán a legalacsonyabb, 9,4%-os arány.",
+  "linkDataAccessDescription": "Hozzáférés az adatokhoz",
+  "customUnitLabel": "a lakosság",
+  "tooltipExtraInfoLabel": "Kattintson a további információkért"
 }

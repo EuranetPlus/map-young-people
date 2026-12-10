@@ -1,13 +1,18 @@
 {
-  "heading": "Jaki jest udział ludzi młodych w UE?",
-  "subheading": "W 2025 r. średni odsetek ludności w wieku 15–24 lat w UE wynosił 10,7% (w 2024 r. wynosił 10,7%, a w roku poprzednim 10,6%).",
+  "heading": "Jaki jest odsetek osób w wieku 15–24 lat w UE?",
+  "subheading": "W 2025 r. 10,8% populacji UE stanowiły osoby w wieku 15–24 lat. Najwyższy odsetek odnotowała Irlandia – 12,7%, a najniższy Malta – 9,4%.",
   "legend1": "Brak dostępnych danych",
   "tooltip1": "populacji",
   "textSourceDescription": "Źródło",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Notatka",
-  "textNote": "Eurostat to urząd statystyczny Unii Europejskiej odpowiedzialny za publikację wysokiej jakości statystyk i wskaźników obejmujących całą Europę, które umożliwiają porównywanie krajów i regionów.",
+  "textNote": "Dane przedstawiają odsetek osób w wieku 15–24 lat w całkowitej populacji każdego kraju na dzień 1 stycznia 2025 r., wliczając w to obie płcie. Wartości bazują na bezpośrednio publikowanych przez Eurostat danych o udziale w populacji osób w wieku 15–24 lat i są podane z dokładnością do jednego miejsca po przecinku. Dane dla Francji, Polski i Rumunii są wstępne i/lub szacunkowe.",
   "textDataAccess": "Dostęp do danych",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Kliknij, aby uzyskać więcej informacji"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Kliknij, aby uzyskać więcej informacji",
+  "title": "Jaki jest odsetek osób w wieku 15–24 lat w UE?",
+  "subtitle": "W 2025 r. 10,8% populacji UE stanowiły osoby w wieku 15–24 lat. Najwyższy odsetek odnotowała Irlandia – 12,7%, a najniższy Malta – 9,4%.",
+  "linkDataAccessDescription": "Dostęp do danych",
+  "customUnitLabel": "populacji",
+  "tooltipExtraInfoLabel": "Kliknij, aby uzyskać więcej informacji"
 }

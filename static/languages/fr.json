@@ -1,13 +1,18 @@
 {
-  "heading": "Quelle est la part des jeunes dans l'UE ?",
-  "subheading": "En 2025, le pourcentage moyen de la population de l'UE âgée de 15 à 24 ans était de 10,7 % (il était de 10,7 % en 2024 et de 10,6 % l'année précédente).",
+  "heading": "Quelle est la part des personnes âgées de 15 à 24 ans dans l'UE ?",
+  "subheading": "En 2025, 10,8 % de la population de l'UE était âgée de 15 à 24 ans. L'Irlande affichait la part la plus élevée (12,7 %), tandis que Malte présentait la plus faible (9,4 %).",
   "legend1": "Aucune donnée disponible",
   "tooltip1": "de la population",
   "textSourceDescription": "Source",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Note",
-  "textNote": "Eurostat est l'office statistique de l'Union européenne, chargé de publier des statistiques et des indicateurs de haute qualité à l'échelle européenne permettant des comparaisons entre pays et régions.",
+  "textNote": "Les chiffres indiquent la part des 15-24 ans dans la population totale de chaque pays au 1er janvier 2025, tous sexes confondus. Les valeurs sont issues des données publiées par Eurostat concernant la part de la population âgée de 15 à 24 ans et sont arrondies à une décimale. Les chiffres pour la France, la Pologne et la Roumanie sont préliminaires et/ou estimés.",
   "textDataAccess": "Accéder aux données",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Cliquez pour plus d'informations"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Cliquez pour plus d'informations",
+  "title": "Quelle est la part des personnes âgées de 15 à 24 ans dans l'UE ?",
+  "subtitle": "En 2025, 10,8 % de la population de l'UE était âgée de 15 à 24 ans. L'Irlande affichait la part la plus élevée (12,7 %), tandis que Malte présentait la plus faible (9,4 %).",
+  "linkDataAccessDescription": "Accéder aux données",
+  "customUnitLabel": "de la population",
+  "tooltipExtraInfoLabel": "Cliquez pour plus d'informations"
 }

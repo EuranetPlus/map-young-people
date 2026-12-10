@@ -1,13 +1,18 @@
 {
-  "heading": "What's the share of young people in the EU?",
-  "subheading": "In 2025, the EU's average percentage of the population aged 15 to 24 was 10.7% (it was 10.7% in 2024, and 10.6% the previous year).",
+  "heading": "What is the share of people aged 15–24 in the EU?",
+  "subheading": "In 2025, 10.8% of the EU population was aged 15–24. Ireland recorded the highest share at 12.7%, while Malta had the lowest at 9.4%.",
   "legend1": "No data available",
   "tooltip1": "of population",
   "textSourceDescription": "Source",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Note",
-  "textNote": "Eurostat is the statistical office of the European Union, responsible for publishing high-quality Europe-wide statistics and indicators that enable comparisons between countries and regions.",
+  "textNote": "The figures show people aged 15–24 as a share of each country's total population on 1 January 2025, including both sexes. Values use Eurostat's directly published population share for ages 15–24 and are shown to one decimal place. Figures for France, Poland and Romania are preliminary and/or estimated.",
   "textDataAccess": "Access the data",
-  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010/default/table?lang=en",
-  "textCountryClick": "Click for more info"
+  "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+  "textCountryClick": "Click for more info",
+  "title": "What is the share of people aged 15–24 in the EU?",
+  "subtitle": "In 2025, 10.8% of the EU population was aged 15–24. Ireland recorded the highest share at 12.7%, while Malta had the lowest at 9.4%.",
+  "linkDataAccessDescription": "Access the data",
+  "customUnitLabel": "of population",
+  "tooltipExtraInfoLabel": "Click for more info"
 }
